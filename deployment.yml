@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: tienda-api
-        image: tienda-api:1.0
+        image: tienda-api:1.1.0
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8000
